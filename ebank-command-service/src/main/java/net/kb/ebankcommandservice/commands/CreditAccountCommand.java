@@ -7,7 +7,7 @@ import org.axonframework.modelling.command.TargetAggregateIdentifier;
 @Getter @AllArgsConstructor
 public class CreditAccountCommand {
     @TargetAggregateIdentifier
-    private  String accountID;
+    private String accountId;
     private double amount;
     private String currency;
 }
